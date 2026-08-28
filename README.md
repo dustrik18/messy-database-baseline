@@ -1,5 +1,8 @@
 # Recruitment Engagement — Messy Dataset, Baseline Model
 
+MLSA SRM Technical Recruitment Task 6.2. Predicts whether an applicant will complete
+their assigned task (`completed_task`), based on their profile data.
+
 ## How to run locally
 
 1. Clone this repo and open `messy_dataset_baseline.ipynb`.

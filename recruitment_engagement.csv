@@ -1,0 +1,265 @@
+applicant_id,name,domain,subdomain,prep_hours_last_week,quiz_score,year,signup_source,prior_experience,days_since_signup,completed_task
+42,Rohan Patel,Creatives,Video,2.6,48,First,Instagram,Yes,75,No
+2,Priya Nair,CREATIVES,,10.8,0,2,whatsapp,no,43,Yes
+56,Riya Sharma,creatives,Design,-0.8,66,1st Year,Instagram,Y,55,Yes
+110,Ananya Reddy,technical,Backend,-0.4,99,First,College Poster,N,23,Yes
+185,Sai Gupta,Corporate,Operations,4.7,1,2,N/A,no,71,No
+93,Diya Kumar,CREATIVES,Photography,6.1,97,1,Instagram,,80,Yes
+216,Aditya Iyer,Technical,Web Dev,6.8,16,1st Year,WhatsApp,Yes,59,No
+94,Riya Gupta,CREATIVES,Video,7.7,19,2nd year,College Poster,N,38,No
+32,Krishna Iyer,Technical,AI/ML,44.9,98,2nd year,whatsapp,Y,24,Yes
+241,Arjun Sharma,Technical,AI/ML,7.2,90,1st Year,N/A,no,64,No
+243,Rohan Sharma,Corporate,Operations,9.2,28,1st Year,whatsapp,no,-3,No
+129,Kavya Patel,Technical,,-0.2,18,,College Poster,Y,5,Yes
+171,Priya Nair,CREATIVES,Photography,5.3,18,2nd year,Friend Referral,no,38,Yes
+35,Anika Gupta,Corporate,PR,6.4,9,2,Friend Referral,yes,40,Yes
+191,Aadhya Gupta,TECHNICAL,Backend,4.0,98,,whatsapp,yes,88,Yes
+251,Navya Patel,creatives,Video,0.8,43,,College Poster,No,40,Yes
+40,Ishaan Patel,Corporate,Sponsorship,8.5,83,First,WhatsApp,,3,Yes
+63,Myra Sharma,CORPORATE,,4.5,83,2nd year,WhatsApp,No,64,Yes
+164,Vivaan Patel,corporate,,,1,1,College Poster,,55,Yes
+149,Myra Kumar,corporate,,2.8,83,1,Instagram,Y,50,Yes
+52,Myra Iyer,CREATIVES,Design,5.9,97,2,Friend Referral,N,10,Yes
+11,Rohan Nair,Technical,Web Dev,9.0,98,First,College Poster,Y,21,No
+37,Riya Sharma,creatives,,8.8,53,First,LinkedIn,,77,Yes
+68,Rohan Reddy,technical,Backend,4.5,54,2nd year,N/A,yes,25,No
+132,Riya Nair,Creatives,,6.1,79,2nd year,Instagram,,87,Yes
+196,Krishna Gupta,Technical,Backend,7.3,54,2nd year,WhatsApp,No,49,No
+235,Vivaan Reddy,technical,AI/ML,7.7,5,First,College Poster,No,80,No
+142,Ananya Iyer,CREATIVES,Photography,5.0,51,,Friend Referral,Yes,51,Yes
+250,Rohan Singh,corporate,PR,7.7,15,First,LinkedIn,Y,79,No
+73,Priya Kumar,technical,Web Dev,5.9,33,First,Friend Referral,Yes,86,Yes
+136,Ishaan Iyer,TECHNICAL,,5.2,44,2,Friend Referral,Yes,36,Yes
+156,Vivaan Iyer,CORPORATE,Sponsorship,5.4,97,First,LinkedIn,No,61,No
+100,Myra Kumar,technical,Backend,9.4,98,2,Instagram,No,9,Yes
+19,Krishna Singh,TECHNICAL,AI/ML,5.2,72,1st Year,Instagram,N,40,Yes
+253,Aditya Reddy,creatives,,,25,1,Friend Referral,,67,No
+139,Anika Gupta,Creatives,Video,4.1,73,First,whatsapp,,4,Yes
+66,Vihaan Gupta,TECHNICAL,Backend,,7,1st Year,College Poster,No,31,No
+239,Diya Sharma,corporate,PR,5.3,29,First,College Poster,,41,Yes
+189,Diya Singh,TECHNICAL,AI/ML,7.2,68,,Instagram,yes,90,Yes
+149,Myra Kumar,corporate,,2.8,83,1,Instagram,Y,50,Yes
+55,Rohan Gupta,technical,Backend,3.8,10,2nd year,whatsapp,yes,77,Yes
+215,Aadhya Gupta,CREATIVES,Photography,7.2,7,2,Instagram,No,51,No
+74,Priya Kumar,Creatives,Design,7.5,89,2nd year,WhatsApp,No,5,Yes
+257,Vivaan Patel,corporate,,7.6,87,1st Year,College Poster,N,12,Yes
+140,Sai Sharma,corporate,Operations,9.9,37,1,Friend Referral,Y,77,No
+75,Anika Patel,Technical,AI/ML,3.8,69,First,whatsapp,No,53,No
+120,Navya Singh,CORPORATE,Sponsorship,9.0,9,First,LinkedIn,yes,16,No
+9,Priya Iyer,creatives,Design,54.4,64,,WhatsApp,,80,Yes
+161,Vivaan Sharma,Corporate,Operations,7.6,7,First,LinkedIn,no,84,Yes
+101,Navya Sharma,creatives,Photography,4.6,79,2,whatsapp,no,5,Yes
+57,Aditya Gupta,corporate,PR,5.4,63,2nd year,N/A,,-3,Yes
+45,Ishaan Kumar,Technical,Backend,7.7,48,2nd year,N/A,yes,23,Yes
+197,Vihaan Kumar,corporate,Operations,1.9,86,,LinkedIn,Yes,78,Yes
+50,Rohan Gupta,corporate,PR,,61,1,College Poster,no,9,No
+231,Krishna Patel,technical,,7.6,84,2nd year,Instagram,Yes,3,Yes
+138,Krishna Nair,Technical,,9.6,87,1,LinkedIn,No,52,No
+95,Diya Patel,corporate,,8.8,11,,College Poster,no,74,No
+144,Vihaan Gupta,Corporate,,8.2,90,First,WhatsApp,N,37,Yes
+180,Vihaan Sharma,CORPORATE,Sponsorship,9.1,94,2,LinkedIn,No,42,No
+36,Arjun Nair,CORPORATE,Operations,2.4,52,2nd year,College Poster,Yes,26,Yes
+192,Anika Kumar,Creatives,Design,3.9,85,1,N/A,Y,50,Yes
+162,Priya Singh,Technical,Backend,6.7,64,First,College Poster,,22,Yes
+203,Arjun Kumar,CORPORATE,Sponsorship,4.8,31,2nd year,WhatsApp,no,78,Yes
+198,Reyansh Reddy,CORPORATE,,9.7,12,1,LinkedIn,N,49,No
+183,Riya Patel,corporate,,1.9,78,First,Instagram,yes,15,Yes
+158,Diya Iyer,corporate,,1.0,92,1st Year,Instagram,yes,40,Yes
+65,Ananya Singh,CORPORATE,,6.6,36,First,WhatsApp,no,12,No
+76,Kavya Singh,Corporate,PR,7.9,30,1,whatsapp,yes,69,No
+119,Reyansh Reddy,technical,Web Dev,3.5,16,1,WhatsApp,yes,50,No
+247,Krishna Sharma,creatives,Video,4.0,33,2nd year,College Poster,N,4,No
+173,Sara Kumar,CORPORATE,Operations,4.7,22,1st Year,Friend Referral,N,88,No
+54,Reyansh Singh,TECHNICAL,AI/ML,2.9,18,2,N/A,yes,76,No
+161,Vivaan Sharma,Corporate,Operations,7.6,7,First,LinkedIn,no,84,Yes
+102,Krishna Gupta,creatives,,5.0,100,2,Friend Referral,N,73,Yes
+112,Diya Sharma,creatives,Video,-0.0,51,2nd year,Friend Referral,No,63,Yes
+116,Sara Patel,Creatives,Video,6.2,31,1,whatsapp,No,63,No
+28,Vihaan Singh,CORPORATE,PR,8.9,14,,Instagram,yes,5,Yes
+51,Arjun Reddy,creatives,Design,7.5,79,,College Poster,no,56,Yes
+223,Sai Kumar,Technical,AI/ML,0.3,46,1st Year,whatsapp,N,50,Yes
+178,Navya Nair,corporate,,4.3,88,1st Year,WhatsApp,no,13,No
+26,Krishna Iyer,TECHNICAL,Web Dev,,60,2nd year,Friend Referral,yes,29,No
+79,Arjun Iyer,Technical,Web Dev,7.9,2,1,Instagram,N,53,No
+33,Aadhya Nair,TECHNICAL,Web Dev,10.7,28,First,LinkedIn,no,6,No
+91,Ananya Singh,creatives,,5.2,79,First,Friend Referral,Yes,55,Yes
+137,Sara Iyer,creatives,Photography,7.1,17,First,LinkedIn,No,31,No
+18,Ananya Sharma,TECHNICAL,,9.5,20,,WhatsApp,,23,Yes
+175,Reyansh Gupta,CORPORATE,Sponsorship,8.2,81,1st Year,whatsapp,No,54,Yes
+22,Arjun Iyer,Technical,AI/ML,2.0,91,First,whatsapp,,33,Yes
+6,Priya Nair,creatives,Design,,40,1,Instagram,Y,40,Yes
+166,Arjun Singh,technical,AI/ML,12.8,49,,Friend Referral,no,17,No
+90,Myra Reddy,technical,AI/ML,6.8,45,First,WhatsApp,no,2,Yes
+48,Ishaan Iyer,Corporate,Sponsorship,10.5,95,First,Instagram,No,27,Yes
+195,Aditya Kumar,CREATIVES,Photography,10.0,54,First,WhatsApp,Yes,27,Yes
+259,Myra Iyer,Technical,,9.9,1,1,N/A,Y,85,No
+38,Ishaan Singh,Corporate,,6.1,51,2nd year,Instagram,Y,-3,Yes
+82,Aadhya Iyer,CORPORATE,,6.4,83,,whatsapp,,27,No
+46,Ishaan Kumar,CORPORATE,PR,4.5,24,First,College Poster,no,71,No
+234,Krishna Sharma,CORPORATE,,11.7,60,2,College Poster,yes,10,No
+131,Ananya Gupta,CREATIVES,Video,5.5,53,First,N/A,N,-3,Yes
+204,Sai Patel,TECHNICAL,AI/ML,9.0,44,First,Friend Referral,No,47,No
+232,Aditya Gupta,technical,,8.3,33,,College Poster,No,47,Yes
+210,Aarav Kumar,TECHNICAL,,5.9,13,2,College Poster,no,7,Yes
+153,Navya Nair,corporate,PR,12.8,80,,College Poster,Yes,44,Yes
+15,Vihaan Sharma,CORPORATE,PR,6.5,17,1st Year,College Poster,No,9,No
+151,Vihaan Sharma,creatives,Design,6.1,86,1,Instagram,N,5,Yes
+240,Aditya Nair,Corporate,,9.4,47,,N/A,No,8,Yes
+190,Navya Patel,technical,Web Dev,0.6,16,2,Instagram,No,41,No
+155,Sara Sharma,creatives,,4.5,82,2nd year,N/A,yes,11,No
+208,Vivaan Singh,technical,Backend,8.2,11,1,Friend Referral,No,37,Yes
+147,Reyansh Gupta,TECHNICAL,,7.2,7,First,N/A,yes,2,No
+77,Vivaan Singh,Corporate,Sponsorship,11.3,81,1,WhatsApp,,42,Yes
+80,Anika Gupta,CORPORATE,Sponsorship,8.1,,First,LinkedIn,yes,58,Yes
+256,Sai Patel,CORPORATE,Sponsorship,11.4,98,1,LinkedIn,Yes,84,Yes
+154,Navya Kumar,creatives,,8.7,96,2,N/A,No,38,Yes
+252,Aditya Gupta,CORPORATE,Operations,,57,2,LinkedIn,,20,No
+201,Riya Singh,CORPORATE,Operations,,,2,WhatsApp,Yes,50,No
+109,Priya Sharma,corporate,Sponsorship,,100,2,whatsapp,N,80,Yes
+246,Rohan Iyer,Creatives,,9.4,81,1st Year,Friend Referral,N,83,Yes
+105,Myra Sharma,CORPORATE,PR,,12,First,Friend Referral,,18,Yes
+7,Sara Reddy,Corporate,Operations,5.9,74,2,Instagram,Y,63,Yes
+182,Aditya Patel,Creatives,Video,3.5,33,2nd year,LinkedIn,N,40,No
+212,Arjun Nair,corporate,PR,3.2,94,2nd year,Friend Referral,No,9,Yes
+44,Diya Gupta,Creatives,,2.3,83,,N/A,no,59,Yes
+122,Priya Iyer,TECHNICAL,Backend,2.8,82,,Instagram,No,84,No
+59,Reyansh Iyer,Creatives,Video,1.7,77,First,Instagram,yes,-3,Yes
+86,Kavya Sharma,CREATIVES,Video,45.5,43,2,N/A,No,72,Yes
+84,Diya Reddy,Creatives,Video,3.4,85,2nd year,N/A,N,6,Yes
+53,Aditya Reddy,technical,,45.8,58,2,Friend Referral,,80,No
+78,Riya Nair,TECHNICAL,AI/ML,4.2,29,2,N/A,Y,0,No
+248,Reyansh Kumar,CREATIVES,Photography,1.7,60,First,Friend Referral,Y,38,No
+1,Vihaan Sharma,creatives,Photography,6.8,11,1,WhatsApp,Yes,27,No
+10,Kavya Nair,technical,AI/ML,7.7,67,,Friend Referral,no,2,Yes
+199,Arjun Nair,CORPORATE,Sponsorship,6.0,,First,Friend Referral,No,66,Yes
+249,Priya Reddy,Corporate,,7.6,23,1st Year,whatsapp,Yes,28,No
+220,Navya Kumar,Creatives,Photography,4.2,34,First,WhatsApp,,28,No
+260,Navya Patel,CREATIVES,Design,3.6,58,1st Year,Friend Referral,no,6,Yes
+150,Krishna Sharma,technical,,9.2,68,2,Instagram,no,44,Yes
+31,Riya Kumar,corporate,,4.4,94,1,Friend Referral,Y,84,Yes
+193,Reyansh Gupta,corporate,PR,3.9,43,1,WhatsApp,Yes,80,Yes
+194,Vihaan Reddy,corporate,Sponsorship,9.4,88,First,Friend Referral,No,35,Yes
+128,Diya Singh,Corporate,,7.1,46,1,College Poster,Y,57,Yes
+23,Vivaan Patel,creatives,Video,8.6,20,,whatsapp,no,-3,Yes
+115,Diya Reddy,Technical,,7.1,49,1,LinkedIn,No,86,Yes
+114,Sai Gupta,corporate,Sponsorship,7.9,78,1st Year,whatsapp,,7,Yes
+118,Ananya Kumar,Creatives,Video,10.0,91,First,whatsapp,No,46,Yes
+21,Krishna Kumar,Corporate,,8.3,83,First,N/A,Y,38,Yes
+61,Aadhya Nair,CREATIVES,Photography,7.6,100,1,Friend Referral,N,38,Yes
+104,Navya Patel,Corporate,Operations,4.8,18,1,Instagram,,57,No
+97,Sai Sharma,TECHNICAL,,9.6,36,1st Year,whatsapp,Y,6,No
+141,Rohan Gupta,CREATIVES,,7.2,14,First,College Poster,N,32,Yes
+185,Sai Gupta,Corporate,Operations,4.7,1,2,N/A,no,71,No
+163,Arjun Nair,TECHNICAL,Backend,6.9,51,2,whatsapp,No,38,No
+13,Aarav Nair,Creatives,Design,9.8,42,2,Friend Referral,N,62,Yes
+72,Ishaan Gupta,CORPORATE,PR,4.7,9,2,N/A,N,86,No
+85,Diya Patel,CREATIVES,Photography,7.9,71,1st Year,LinkedIn,No,54,No
+62,Anika Reddy,CORPORATE,,4.2,69,1st Year,N/A,No,89,Yes
+83,Myra Kumar,corporate,,5.7,19,2nd year,WhatsApp,Yes,10,Yes
+126,Sai Kumar,CREATIVES,Video,5.9,65,1st Year,College Poster,Yes,11,Yes
+20,Rohan Gupta,Corporate,Sponsorship,5.6,12,2,LinkedIn,yes,16,No
+228,Aadhya Kumar,creatives,Design,7.1,73,First,Instagram,No,57,No
+127,Krishna Nair,creatives,Design,9.3,60,1,N/A,Yes,55,Yes
+121,Riya Reddy,technical,Web Dev,7.8,90,,Friend Referral,,10,Yes
+130,Ananya Gupta,creatives,Photography,12.3,41,1st Year,Instagram,no,78,Yes
+221,Aadhya Kumar,Technical,AI/ML,1.5,3,1st Year,LinkedIn,Y,18,Yes
+3,Ananya Patel,technical,Web Dev,,58,2nd year,WhatsApp,Y,37,Yes
+14,Riya Gupta,technical,,7.8,55,2nd year,College Poster,,6,No
+207,Sai Sharma,CREATIVES,,6.4,9,1,LinkedIn,N,6,No
+143,Arjun Gupta,Corporate,Sponsorship,5.9,38,,WhatsApp,yes,83,Yes
+39,Riya Sharma,TECHNICAL,,8.2,27,1st Year,N/A,no,35,No
+237,Vihaan Singh,Technical,Web Dev,9.4,68,2nd year,Friend Referral,no,83,Yes
+165,Vihaan Sharma,Technical,,5.1,69,1,Instagram,,-3,Yes
+255,Navya Kumar,CORPORATE,Operations,2.4,,2,whatsapp,No,27,Yes
+89,Riya Gupta,CREATIVES,Video,,38,2,N/A,yes,37,Yes
+202,Navya Singh,CORPORATE,,-1.4,78,1,Friend Referral,Yes,65,No
+64,Vihaan Gupta,TECHNICAL,,42.9,19,1st Year,Friend Referral,Y,88,Yes
+170,Priya Singh,Technical,Web Dev,3.4,76,2nd year,WhatsApp,yes,52,Yes
+111,Sara Sharma,Corporate,Sponsorship,7.6,50,,College Poster,yes,4,Yes
+25,Priya Singh,CREATIVES,Photography,8.0,22,1,Instagram,N,42,Yes
+159,Krishna Reddy,technical,,5.4,31,First,whatsapp,yes,32,Yes
+236,Ananya Patel,technical,,5.4,66,1,N/A,N,79,No
+134,Ananya Gupta,creatives,Video,7.5,68,1st Year,whatsapp,,87,No
+133,Vihaan Nair,technical,Backend,3.3,78,First,whatsapp,Yes,90,Yes
+87,Aarav Patel,CREATIVES,Photography,3.7,41,,LinkedIn,Yes,6,No
+172,Ishaan Nair,CREATIVES,,4.3,13,1,College Poster,yes,79,No
+58,Ishaan Kumar,technical,Web Dev,7.3,52,,Friend Referral,Y,63,No
+145,Arjun Gupta,technical,Backend,2.7,85,2,whatsapp,,76,Yes
+224,Ananya Reddy,TECHNICAL,,2.5,83,First,LinkedIn,N,78,Yes
+148,Reyansh Patel,technical,Backend,2.9,7,1,College Poster,Yes,36,No
+135,Kavya Gupta,Technical,Backend,4.0,36,First,whatsapp,no,40,No
+238,Vivaan Reddy,corporate,Operations,4.2,,1st Year,whatsapp,No,6,No
+181,Krishna Singh,Creatives,Photography,52.3,75,1,whatsapp,No,26,Yes
+4,Diya Nair,Creatives,Design,8.1,10,1,College Poster,yes,58,Yes
+81,Anika Singh,CORPORATE,Sponsorship,-0.6,77,2,Friend Referral,Y,81,Yes
+168,Krishna Kumar,creatives,,7.2,48,,Friend Referral,,31,Yes
+67,Sai Reddy,Technical,,4.4,59,2nd year,Friend Referral,N,1,Yes
+17,Aarav Singh,corporate,PR,-0.7,91,2,Friend Referral,No,7,Yes
+12,Myra Nair,CREATIVES,Photography,7.8,85,2nd year,LinkedIn,no,15,Yes
+213,Riya Patel,Technical,AI/ML,3.5,98,1st Year,College Poster,yes,15,Yes
+106,Anika Reddy,creatives,,15.6,2,2,LinkedIn,N,77,Yes
+230,Myra Reddy,creatives,Photography,6.8,24,,whatsapp,N,69,Yes
+125,Ananya Kumar,Corporate,PR,4.6,57,1,WhatsApp,yes,49,Yes
+222,Anika Iyer,technical,Web Dev,3.0,,2nd year,WhatsApp,yes,78,Yes
+226,Kavya Nair,CREATIVES,Design,9.5,95,1st Year,Friend Referral,No,81,Yes
+187,Riya Gupta,CREATIVES,Design,3.9,69,1,N/A,N,56,No
+176,Kavya Gupta,creatives,,1.1,46,,LinkedIn,N,10,Yes
+8,Vihaan Reddy,Creatives,,2.3,76,,Friend Referral,Y,1,Yes
+211,Ishaan Patel,Technical,,5.1,12,First,N/A,no,9,Yes
+92,Riya Singh,Creatives,,9.0,28,2,WhatsApp,Y,81,No
+200,Aadhya Iyer,Creatives,Photography,10.1,63,1,LinkedIn,Yes,46,Yes
+98,Aditya Kumar,TECHNICAL,,5.8,84,,N/A,No,42,Yes
+157,Rohan Sharma,Technical,Web Dev,5.9,90,2,LinkedIn,yes,36,Yes
+244,Aarav Gupta,TECHNICAL,AI/ML,,32,1st Year,whatsapp,N,82,No
+254,Krishna Nair,creatives,Video,10.4,75,1,N/A,Yes,38,Yes
+174,Krishna Kumar,corporate,,9.9,25,,Instagram,N,-3,No
+146,Sara Kumar,TECHNICAL,Web Dev,7.9,64,,Instagram,No,41,Yes
+206,Sai Iyer,TECHNICAL,Web Dev,7.1,5,1,Instagram,Yes,60,No
+124,Rohan Gupta,TECHNICAL,,4.4,7,2nd year,College Poster,no,26,Yes
+152,Reyansh Sharma,TECHNICAL,Backend,7.1,73,,N/A,N,41,No
+107,Rohan Nair,Corporate,Sponsorship,6.3,63,1,whatsapp,Y,73,Yes
+27,Aadhya Kumar,Corporate,PR,3.9,42,1,Friend Referral,No,74,Yes
+41,Aarav Reddy,Technical,,4.1,98,,LinkedIn,N,14,Yes
+217,Myra Singh,Corporate,,5.2,35,2,WhatsApp,Y,79,No
+16,Priya Patel,TECHNICAL,Web Dev,4.6,30,2nd year,College Poster,No,51,Yes
+186,Anika Singh,creatives,,9.0,97,1,Friend Referral,No,68,Yes
+179,Aditya Patel,Creatives,Video,4.7,60,First,whatsapp,no,40,Yes
+34,Vihaan Gupta,technical,Backend,2.3,78,,College Poster,,70,Yes
+29,Priya Nair,corporate,Sponsorship,12.4,15,1st Year,LinkedIn,yes,85,Yes
+43,Vihaan Iyer,CREATIVES,Design,50.7,8,1st Year,WhatsApp,,53,Yes
+233,Sara Sharma,corporate,,5.5,89,1,whatsapp,yes,69,Yes
+227,Ananya Gupta,technical,AI/ML,6.0,,2nd year,whatsapp,no,21,Yes
+167,Aditya Kumar,Technical,,6.1,76,1st Year,WhatsApp,N,34,Yes
+108,Myra Sharma,creatives,Photography,10.3,85,1st Year,WhatsApp,Y,69,No
+205,Ishaan Patel,technical,,5.8,9,,Friend Referral,Yes,63,Yes
+123,Ananya Sharma,Technical,Web Dev,10.9,73,First,WhatsApp,no,80,Yes
+218,Anika Singh,creatives,Design,4.3,53,,Instagram,N,69,No
+177,Diya Reddy,CREATIVES,Design,2.0,42,2nd year,WhatsApp,Yes,12,Yes
+99,Diya Iyer,CREATIVES,,9.2,82,2,whatsapp,N,87,Yes
+214,Rohan Sharma,technical,AI/ML,6.8,45,1,whatsapp,yes,33,Yes
+70,Kavya Gupta,Corporate,PR,1.7,32,First,N/A,N,87,No
+117,Vihaan Iyer,CORPORATE,,6.9,25,1,College Poster,No,56,No
+242,Aarav Nair,corporate,,4.1,75,1st Year,Instagram,,33,Yes
+103,Rohan Singh,CREATIVES,,11.4,32,2nd year,N/A,yes,70,No
+30,Rohan Reddy,technical,,3.9,78,2nd year,LinkedIn,,0,Yes
+47,Anika Gupta,Technical,Backend,6.8,60,1st Year,College Poster,N,70,No
+258,Kavya Reddy,Corporate,Sponsorship,7.6,63,2,N/A,yes,66,Yes
+209,Kavya Nair,corporate,,11.2,31,2nd year,WhatsApp,No,69,No
+96,Vivaan Gupta,CREATIVES,Photography,6.7,19,2nd year,WhatsApp,,43,Yes
+21,Krishna Kumar,Corporate,,8.3,83,First,N/A,Y,38,Yes
+188,Vihaan Nair,Corporate,,5.0,11,1,N/A,,30,No
+225,Riya Reddy,corporate,PR,9.4,50,,WhatsApp,No,77,No
+69,Vihaan Nair,CORPORATE,PR,-2.4,84,1,LinkedIn,,87,No
+160,Anika Gupta,TECHNICAL,Backend,7.9,62,,whatsapp,Yes,-3,No
+245,Diya Gupta,Corporate,,4.8,0,First,N/A,,47,No
+113,Navya Iyer,TECHNICAL,,9.6,41,1st Year,whatsapp,yes,39,No
+229,Rohan Sharma,corporate,Sponsorship,7.6,70,1,Friend Referral,Y,78,No
+184,Diya Reddy,creatives,,2.3,54,First,LinkedIn,N,82,Yes
+169,Arjun Singh,CREATIVES,Photography,,39,1st Year,WhatsApp,No,11,Yes
+88,Vivaan Patel,corporate,,8.3,34,,WhatsApp,yes,55,No
+71,Vivaan Iyer,Corporate,PR,5.9,22,,Friend Referral,Y,64,No
+5,Diya Kumar,TECHNICAL,Backend,4.6,68,2,College Poster,no,34,Yes
+24,Arjun Sharma,CORPORATE,Operations,,46,1,Friend Referral,No,87,Yes
+49,Riya Iyer,Technical,Backend,50.7,6,First,Instagram,N,62,Yes
+60,Krishna Patel,Corporate,Operations,7.8,65,2nd year,N/A,no,60,Yes
+219,Diya Gupta,creatives,Video,9.0,40,1,N/A,,35,No
